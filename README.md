@@ -1,8 +1,12 @@
+# AI CrashTest
+
+An evaluation toolkit for testing LLM behavior, diagnosing failures and improving release quality.
+
+[Source repository](https://github.com/vitesh9876/ai-crashtest) · [Developer profile](https://github.com/vitesh9876)
+
+---
+
 <div align="center">
-
-# ⚡ AI CrashTest
-
-### **"Break your AI before your users do."**
 
 An enterprise-grade platform to stress-test, evaluate, classify failures, and automatically harden LLMs before they reach production.
 
@@ -19,7 +23,7 @@ An enterprise-grade platform to stress-test, evaluate, classify failures, and au
 
 ---
 
-## 💡 Why AI CrashTest?
+## Why AI CrashTest?
 
 In standard software development, releases are protected by unit, integration, and load tests. Yet in AI development, LLMs are frequently deployed without automated safety nets, leaving applications vulnerable to:
 
@@ -32,7 +36,7 @@ In standard software development, releases are protected by unit, integration, a
 
 ---
 
-## 🚀 Architecture & Core Flow
+## Architecture & Core Flow
 
 ```mermaid
 flowchart LR
@@ -46,7 +50,7 @@ flowchart LR
 
 ---
 
-## ✨ Core Capabilities
+## Core Capabilities
 
 ### 1. 🎯 Interactive 3-Step Workflow
 - **Step 1: Connect Model** → Integrates seamlessly with OpenAI-compatible APIs or custom endpoints.
@@ -68,7 +72,7 @@ flowchart LR
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technologies Used |
 | :--- | :--- |
@@ -79,7 +83,7 @@ flowchart LR
 
 ---
 
-## 🏁 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.11+
@@ -117,7 +121,7 @@ Open **[http://localhost:3001](http://localhost:3001)** in your browser.
 
 ---
 
-## 🖥️ CI/CD Quality Gate CLI
+## CI/CD Quality Gate CLI
 
 Run automated regression checks locally or in GitHub Actions:
 
@@ -148,7 +152,7 @@ Release blocked by AI CrashTest quality gate. (Exit Code: 1)
 
 ---
 
-## 📊 Presentation Deck
+## Presentation Deck
 
 A complete, 16:9 widescreen PowerPoint presentation with **real application screenshots and speaker notes** is included in the repo:
 
@@ -157,6 +161,6 @@ A complete, 16:9 widescreen PowerPoint presentation with **real application scre
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
