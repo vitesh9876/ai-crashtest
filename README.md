@@ -17,7 +17,7 @@ An enterprise-grade platform to stress-test, evaluate, classify failures, and au
 [![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
-[Live Demo](#-quick-start) • [Architecture](#-architecture--core-flow) • [Features](#-core-capabilities) • [Presentation Deck](#-presentation-deck) • [CI/CD CLI](#-cicd-quality-gate-cli)
+[Live Demo](#quick-start) • [Architecture](#architecture--core-flow) • [Features](#core-capabilities) • [Presentation Deck](#presentation-deck) • [CI/CD CLI](#cicd-quality-gate-cli)
 
 </div>
 
