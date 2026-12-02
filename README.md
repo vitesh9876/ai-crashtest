@@ -1,5 +1,14 @@
 # AI CrashTest
 
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Purpose** | LLM evaluation platform for stress testing, failure classification and automated quality gates. |
+| **Stack** | Next.js, TypeScript, Python, FastAPI |
+| **Quick note** | Configure a test model endpoint and run evaluation suites; see setup below. |
+
+
 An evaluation toolkit for testing LLM behavior, diagnosing failures and improving release quality.
 
 [Source repository](https://github.com/vitesh9876/ai-crashtest) · [Developer profile](https://github.com/vitesh9876)
